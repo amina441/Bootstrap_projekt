@@ -1,0 +1,150 @@
+
+/* Grunddesign */
+
+body {
+    background: #faf7ff;
+    font-family: Arial, sans-serif;
+    color: #342b49;
+}
+
+.form-wrapper {
+    max-width: 850px;
+    margin: auto;
+}
+
+h1 {
+    font-weight: 700;
+    color: #49376b;
+}
+
+.form-tag {
+    background: #eadffc;
+    color: #735aa4;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Formularabschnitte */
+
+.form-section {
+    background: white;
+    border: 1px solid #eee5f5;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(90, 65, 120, 0.05);
+}
+
+.form-section h2 {
+    font-size: 20px;
+    color: #735aa4;
+    font-weight: 700;
+}
+
+.section-description {
+    color: #82748f;
+    margin-bottom: 25px;
+}
+
+/* Eingabefelder */
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #e0d7ed;
+    border-radius: 10px;
+    padding: 12px;
+    background: #fdfbff;
+    transition: all 0.2s ease;
+}
+
+.form-control:hover,
+.form-select:hover {
+    border-color: #b59bd9;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #9675c4;
+    box-shadow: 0 0 0 3px rgba(150, 117, 196, 0.15);
+    background: white;
+}
+
+/* Auswahlfelder */
+
+.form-check-input:checked {
+    background-color: #8266b0;
+    border-color: #8266b0;
+}
+
+.form-check-label {
+    cursor: pointer;
+}
+
+/* Validierung */
+
+.form-control:not(:placeholder-shown):invalid:not(:focus) {
+    border-color: #df8b9c;
+}
+
+.form-control:focus:invalid {
+    border-color: #df8b9c;
+    box-shadow: 0 0 0 3px rgba(223, 139, 156, 0.15);
+}
+
+.form-select:focus:invalid {
+    border-color: #df8b9c;
+}
+
+/* Links */
+
+a {
+    color: #735aa4;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #b16eae;
+    text-decoration: underline;
+}
+
+/* Absende-Button */
+
+.submit-button {
+    width: 100%;
+    background: #8266b0;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.submit-button:hover {
+    background: #6d519e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(109, 81, 158, 0.2);
+}
+
+/* Handy-Ansicht */
+
+@media (max-width: 767px) {
+    .form-section {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}
