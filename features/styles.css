@@ -203,3 +203,14 @@ header p {
     object-fit: contain;
     border-radius: 12px;
 }
+.application-link {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.application-link:hover {
+    text-decoration: none;
+    color: #111;
+}
